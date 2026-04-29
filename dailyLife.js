@@ -3,7 +3,7 @@
 let name = "Doreen";
 let age = 17;
 let favoriteFood = "Pizza";
-let studyHoursPerDay = 4;
+let studyHoursPerDay = 7;
 
 // Bonus variable
 let isStudent = true;
@@ -12,10 +12,10 @@ let isStudent = true;
 // Part 2: Simple Calculations
 
 let weeklyStudyHours = studyHoursPerDay * 7;
-let ageInMonths = age * 12;
+let ageInMonths = 17 * 12;
 
 // Bonus calculation
-let ageInDogYears = age * 7;
+let ageInDogYears = 17 * 7;
 
 
 // Part 3: Output
